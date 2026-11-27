@@ -1,0 +1,26 @@
+D:\Новая папка (2)\Lab8_CRUD\Lab8_CRUD\bin\Debug\Lab8_CRUD.exe.config
+D:\Новая папка (2)\Lab8_CRUD\Lab8_CRUD\bin\Debug\Lab8_CRUD.exe
+D:\Новая папка (2)\Lab8_CRUD\Lab8_CRUD\bin\Debug\Lab8_CRUD.pdb
+D:\Новая папка (2)\Lab8_CRUD\Lab8_CRUD\bin\Debug\System.Data.SqlClient.dll
+D:\Новая папка (2)\Lab8_CRUD\Lab8_CRUD\bin\Debug\System.Data.SqlClient.xml
+D:\Новая папка (2)\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.csproj.AssemblyReference.cache
+D:\Новая папка (2)\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.Form1.resources
+D:\Новая папка (2)\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.Properties.Resources.resources
+D:\Новая папка (2)\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.csproj.GenerateResource.cache
+D:\Новая папка (2)\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.csproj.CoreCompileInputs.cache
+D:\Новая папка (2)\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.csproj.Up2Date
+D:\Новая папка (2)\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.exe
+D:\Новая папка (2)\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.pdb
+C:\vs projects\Lab8_CRUD\Lab8_CRUD\bin\Debug\Lab8_CRUD.exe.config
+C:\vs projects\Lab8_CRUD\Lab8_CRUD\bin\Debug\Lab8_CRUD.exe
+C:\vs projects\Lab8_CRUD\Lab8_CRUD\bin\Debug\Lab8_CRUD.pdb
+C:\vs projects\Lab8_CRUD\Lab8_CRUD\bin\Debug\System.Data.SqlClient.dll
+C:\vs projects\Lab8_CRUD\Lab8_CRUD\bin\Debug\System.Data.SqlClient.xml
+C:\vs projects\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.csproj.AssemblyReference.cache
+C:\vs projects\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.Form1.resources
+C:\vs projects\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.Properties.Resources.resources
+C:\vs projects\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.csproj.GenerateResource.cache
+C:\vs projects\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.csproj.CoreCompileInputs.cache
+C:\vs projects\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.csproj.Up2Date
+C:\vs projects\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.exe
+C:\vs projects\Lab8_CRUD\Lab8_CRUD\obj\Debug\Lab8_CRUD.pdb
