@@ -382,5 +382,75 @@ namespace Lab8_CRUD
             }
             catch { }
         }
+
+        private void buttonExport_Click(object sender, EventArgs e)
+        {
+
+            // Проверяем, есть ли данные для экспорта
+            if (dataGridViewStudents.Rows.Count == 0)
+            {
+                MessageBox.Show("Нет данных для экспорта.", "Предупреждение", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            // Диалог сохранения файла
+            using (SaveFileDialog sfd = new SaveFileDialog())
+            {
+                sfd.Filter = "CSV файлы (*.csv)|*.csv|Все файлы (*.*)|*.*";
+                sfd.Title = "Сохранить как CSV";
+                sfd.FileName = "Экспорт_данных.csv";
+
+                if (sfd.ShowDialog() == DialogResult.OK)
+                {
+                    try
+                    {
+                        // Используем StreamWriter для записи файла
+                        // new UTF8Encoding(true) добавляет BOM, чтобы Excel корректно открывал кириллицу
+                        using (StreamWriter sw = new StreamWriter(sfd.FileName, false, new UTF8Encoding(true)))
+                        {
+                            // 1. Записываем заголовки столбцов
+                            for (int i = 0; i < dataGridViewStudents.Columns.Count; i++)
+                            {
+                                sw.Write(dataGridViewStudents.Columns[i].HeaderText);
+                                if (i < dataGridViewStudents.Columns.Count - 1)
+                                    sw.Write(",");
+                            }
+                            sw.WriteLine();
+
+                            // 2. Записываем строки с данными
+                            foreach (DataGridViewRow row in dataGridViewStudents.Rows)
+                            {
+                                // Пропускаем пустую строку, которая всегда есть в конце DataGridView
+                                if (row.IsNewRow) continue;
+
+                                for (int i = 0; i < dataGridViewStudents.Columns.Count; i++)
+                                {
+                                    // Получаем значение ячейки, если null — пустая строка
+                                    string cellValue = row.Cells[i].Value?.ToString() ?? "";
+
+                                    // Простая защита: если в тексте есть запятая, оборачиваем в кавычки
+                                    if (cellValue.Contains(","))
+                                    {
+                                        cellValue = "\"" + cellValue + "\"";
+                                    }
+
+                                    sw.Write(cellValue);
+                                    if (i < dataGridViewStudents.Columns.Count - 1)
+                                        sw.Write(",");
+                                }
+                                sw.WriteLine();
+                            }
+                        }
+
+                        MessageBox.Show("Данные успешно экспортированы!", "Успех", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    }
+                    catch (Exception ex)
+                    {
+                        MessageBox.Show($"Ошибка при экспорте: {ex.Message}", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    }
+                }
+            }
+        
+        }
     }
-}
+    }

@@ -44,6 +44,7 @@
             this.labelStatus = new System.Windows.Forms.Label();
             this.textBoxSearch = new System.Windows.Forms.TextBox();
             this.buttonSearch = new System.Windows.Forms.Button();
+            this.buttonExport = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewStudents)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericAge)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericGrade)).BeginInit();
@@ -55,7 +56,7 @@
             this.dataGridViewStudents.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dataGridViewStudents.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridViewStudents.Location = new System.Drawing.Point(59, 18);
-            this.dataGridViewStudents.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.dataGridViewStudents.Margin = new System.Windows.Forms.Padding(2);
             this.dataGridViewStudents.Name = "dataGridViewStudents";
             this.dataGridViewStudents.ReadOnly = true;
             this.dataGridViewStudents.RowHeadersWidth = 51;
@@ -77,7 +78,7 @@
             // textBoxName
             // 
             this.textBoxName.Location = new System.Drawing.Point(89, 183);
-            this.textBoxName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.textBoxName.Margin = new System.Windows.Forms.Padding(2);
             this.textBoxName.Name = "textBoxName";
             this.textBoxName.Size = new System.Drawing.Size(174, 20);
             this.textBoxName.TabIndex = 2;
@@ -95,7 +96,7 @@
             // numericAge
             // 
             this.numericAge.Location = new System.Drawing.Point(99, 216);
-            this.numericAge.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.numericAge.Margin = new System.Windows.Forms.Padding(2);
             this.numericAge.Name = "numericAge";
             this.numericAge.Size = new System.Drawing.Size(136, 20);
             this.numericAge.TabIndex = 4;
@@ -113,7 +114,7 @@
             // textBoxGroup
             // 
             this.textBoxGroup.Location = new System.Drawing.Point(99, 245);
-            this.textBoxGroup.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.textBoxGroup.Margin = new System.Windows.Forms.Padding(2);
             this.textBoxGroup.Name = "textBoxGroup";
             this.textBoxGroup.Size = new System.Drawing.Size(120, 20);
             this.textBoxGroup.TabIndex = 6;
@@ -131,7 +132,7 @@
             // numericGrade
             // 
             this.numericGrade.Location = new System.Drawing.Point(128, 278);
-            this.numericGrade.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.numericGrade.Margin = new System.Windows.Forms.Padding(2);
             this.numericGrade.Name = "numericGrade";
             this.numericGrade.Size = new System.Drawing.Size(90, 20);
             this.numericGrade.TabIndex = 8;
@@ -139,7 +140,7 @@
             // buttonAdd
             // 
             this.buttonAdd.Location = new System.Drawing.Point(117, 346);
-            this.buttonAdd.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonAdd.Margin = new System.Windows.Forms.Padding(2);
             this.buttonAdd.Name = "buttonAdd";
             this.buttonAdd.Size = new System.Drawing.Size(67, 33);
             this.buttonAdd.TabIndex = 9;
@@ -149,7 +150,7 @@
             // buttonUpdate
             // 
             this.buttonUpdate.Location = new System.Drawing.Point(206, 346);
-            this.buttonUpdate.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonUpdate.Margin = new System.Windows.Forms.Padding(2);
             this.buttonUpdate.Name = "buttonUpdate";
             this.buttonUpdate.Size = new System.Drawing.Size(64, 33);
             this.buttonUpdate.TabIndex = 10;
@@ -159,7 +160,7 @@
             // buttonDelete
             // 
             this.buttonDelete.Location = new System.Drawing.Point(313, 345);
-            this.buttonDelete.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonDelete.Margin = new System.Windows.Forms.Padding(2);
             this.buttonDelete.Name = "buttonDelete";
             this.buttonDelete.Size = new System.Drawing.Size(65, 34);
             this.buttonDelete.TabIndex = 11;
@@ -169,7 +170,7 @@
             // buttonClear
             // 
             this.buttonClear.Location = new System.Drawing.Point(470, 345);
-            this.buttonClear.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonClear.Margin = new System.Windows.Forms.Padding(2);
             this.buttonClear.Name = "buttonClear";
             this.buttonClear.Size = new System.Drawing.Size(60, 34);
             this.buttonClear.TabIndex = 12;
@@ -203,11 +204,23 @@
             this.buttonSearch.UseVisualStyleBackColor = true;
             this.buttonSearch.Click += new System.EventHandler(this.buttonSearch_Click);
             // 
+            // buttonExport
+            // 
+            this.buttonExport.Location = new System.Drawing.Point(561, 298);
+            this.buttonExport.Margin = new System.Windows.Forms.Padding(2);
+            this.buttonExport.Name = "buttonExport";
+            this.buttonExport.Size = new System.Drawing.Size(60, 34);
+            this.buttonExport.TabIndex = 16;
+            this.buttonExport.Text = "Экспорт в CSV";
+            this.buttonExport.UseVisualStyleBackColor = true;
+            this.buttonExport.Click += new System.EventHandler(this.buttonExport_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(736, 449);
+            this.Controls.Add(this.buttonExport);
             this.Controls.Add(this.buttonSearch);
             this.Controls.Add(this.textBoxSearch);
             this.Controls.Add(this.labelStatus);
@@ -224,7 +237,7 @@
             this.Controls.Add(this.textBoxName);
             this.Controls.Add(this.labelName);
             this.Controls.Add(this.dataGridViewStudents);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "Form1";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Лабораторная работа №8 — CRUD";
@@ -255,6 +268,7 @@
         private System.Windows.Forms.Label labelStatus;
         private System.Windows.Forms.TextBox textBoxSearch;
         private System.Windows.Forms.Button buttonSearch;
+        private System.Windows.Forms.Button buttonExport;
     }
 }
 
